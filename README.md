@@ -10,9 +10,9 @@ Luft draws the best moves as arrows on any chess board on your screen: in a brow
 
 ## Getting started
 
-1. Open `Luft.exe`. There is nothing to install.
+1. Open `Luft.exe`.
 2. Windows may say it protected your PC, because Luft is new and not signed. Click **More info**, then **Run anyway**.
-3. Choose if Luft opens with Windows and gets an icon on your desktop.
+3. Click **Install**. Luft opens by itself, and from then on you find it like any other app: press the Windows key and type Luft. You can delete the file you downloaded.
 4. Press **Start** and open a chess board.
 
 ## What it does
@@ -30,7 +30,7 @@ Bots, lessons, videos and your own games. **Don't use it in games against other 
 ## Good to know
 
 - No account and no ads, and Luft sends nothing about you anywhere. It only asks this page for a newer version when it starts, and you can turn that off in Settings.
-- Your settings are in `%LOCALAPPDATA%\Luft`. To remove Luft, switch off opening with Windows and the icons in Settings, then delete that folder and `Luft.exe`.
+- To remove Luft, open **Installed apps** in Windows' settings (**Apps & features** on Windows 10) and choose **Uninstall** next to Luft. Your saved games and settings stay in `%LOCALAPPDATA%\Luft` unless you tick the box to delete them too.
 - It needs Microsoft's WebView2, which comes with Windows 11 and most copies of Windows 10.
 - Luft is free to use, but its code isn't public. Please share this page rather than the file, so everyone gets the newest version.
 
