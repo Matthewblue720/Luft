@@ -1,0 +1,46 @@
+What Luft is built on
+
+Stockfish 19, the chess engine, by the Stockfish developers (see Stockfish-AUTHORS.txt).
+  Unmodified: Luft carries it inside, unpacks it, and runs it as a program of its own.
+  GNU General Public License v3 (GPL-3.0.txt).
+  Source code: https://github.com/official-stockfish/Stockfish/tree/sf_19
+
+Pieces on Luft's own board, from lichess-org/lila:
+  Classic (cburnett) by Colin M. L. Burnett. GNU GPL v2 or later (GPL-2.0.txt).
+  Merida by Armando Hernandez Marroquin. GNU GPL v2 or later (GPL-2.0.txt).
+  Chessnut by Alexis Luengas. Apache License 2.0 (Apache-2.0.txt).
+  Fantasy by Maurizio Monge. MIT License (below).
+  Rounded (rhosgfx) by RhosGFX. CC0 1.0, public domain.
+
+Piece recognition was made with 42 free piece sets from lichess-org/lila.
+  Luft doesn't carry the pictures. Thanks to everyone who drew them:
+  https://github.com/lichess-org/lila/blob/master/COPYING.md
+
+Opening names from lichess-org/chess-openings. CC0 1.0, public domain.
+Grandmaster game counts from Lichess broadcasts, indexed by ChessKit. CC BY-SA 4.0,
+  https://creativecommons.org/licenses/by-sa/4.0/. Changed: reduced to counts per position.
+
+Winning chances and accuracy follow the formulas Lichess publishes at https://lichess.org/page/accuracy
+
+Microsoft WebView2 shows Luft's windows. See WebView2-LICENSE.txt.
+.NET 10 runs it. MIT License (below).
+
+--- MIT License ---
+
+Copyright Maurizio Monge (Fantasy pieces)
+Copyright (c) .NET Foundation and Contributors (.NET)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

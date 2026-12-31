@@ -1,0 +1,38 @@
+<img src="logo.png" width="96" alt="">
+
+# Luft
+
+Luft draws the best moves as arrows on any chess board on your screen: in a browser, a video, a game or a program. It's free, it's one file, and it runs on your own computer.
+
+**[Download Luft.exe](https://github.com/Matthewblue720/Luft/releases/latest/download/Luft.exe)** for Windows 10 and 11 (64-bit)
+
+![Luft's menu](menu.png)
+
+## Getting started
+
+1. Open `Luft.exe`. There is nothing to install.
+2. Windows may say it protected your PC, because Luft is new and not signed. Click **More info**, then **Run anyway**.
+3. Press **Start** and open a chess board.
+
+## What it does
+
+- Arrows for the best moves, a hint that only marks the piece to move, an evaluation bar and the best lines
+- Reads pieces in all kinds of styles and colours, also with hats or decorations. If it doesn't know yours, show it the starting position once and it learns them.
+- Its own chess board, to play bots, review games and train
+- You choose if screenshots and screen sharing show the arrows
+- Tells you when there's a new version, and updates itself if you say yes
+
+## What it's for
+
+Bots, lessons, videos and your own games. **Don't use it in games against other people.** That's cheating, chess sites ban accounts for it, and it isn't fair to the person on the other side.
+
+## Good to know
+
+- No account and no ads, and Luft sends nothing about you anywhere. It only asks this page for a newer version when it starts, and you can turn that off in Settings.
+- Your settings are in `%LOCALAPPDATA%\Luft`. To remove Luft, delete that folder and `Luft.exe`.
+- It needs Microsoft's WebView2, which comes with Windows 11 and most copies of Windows 10.
+- Luft is free to use, but its code isn't public. Please share this page rather than the file, so everyone gets the newest version.
+
+## Credits
+
+The chess engine is [Stockfish 19](https://github.com/official-stockfish/Stockfish/tree/sf_19) (GPL-3.0). Luft carries the official download unchanged, source code included, and runs it as a program of its own. The opening names and game counts are in [openings.tsv](openings.tsv) (CC BY-SA 4.0). Everything else is in [Credits.txt](Credits.txt), and in Luft's menu under Credits.
