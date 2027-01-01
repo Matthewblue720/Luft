@@ -18,15 +18,20 @@ Luft draws the best moves as arrows on any chess board on your screen: in a brow
 ## What it does
 
 - Arrows for the best moves, a hint that only marks the piece to move, an evaluation bar and the best lines
+- A grade for every move, right on the board: the best one, a mistake or a blunder
+- Follows the whole game: a graph, every move with its grade, and how accurately both sides played. One click takes the game to a full review, and Luft can save every game it follows.
 - Short reasons for the best move, the names of openings, and a voice that says the move out loud if you like
 - Traps: a good move that a bot of this level will probably answer wrong. Tell Luft the bot's level, or let it work that out.
 - Shows what the other side threatens, and doesn't go in circles with a bot that repeats its moves
 - You choose how long it thinks, from half a second to a minute, and how strong its moves are, from 1400 to full strength
-- You choose the colour, thickness and strength of the arrows, and the key that shows and hides the strip
+- You choose the colour, thickness and strength of the arrows, the colour of Luft, the size and place of the strip, and the keys that show and hide the strip and the arrows
+- Shows moves for White, for Black, for both, or always for the side at the bottom of the board
 - Reads pieces in all kinds of styles and colours, also with hats or decorations. If it doesn't know yours, show it the starting position once and it learns them.
 - Its own chess board, to play bots, review games and train
 - You choose if screenshots and screen sharing show the arrows
 - Tells you when there's a new version and updates itself if you say yes, or without asking if you prefer that
+
+![The page about the game you're playing](game.png)
 
 ![Choosing what the arrows look like](arrows.png)
 
