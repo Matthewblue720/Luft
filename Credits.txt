@@ -1,9 +1,9 @@
 What Luft is built on
 
-Stockfish 19, the chess engine, by the Stockfish developers (see Stockfish-AUTHORS.txt).
+Stockfish, the chess engine, official development build of 31 December 2026 (newer than Stockfish 19), by the Stockfish developers (see Stockfish-AUTHORS.txt).
   Unmodified: Luft carries it inside, unpacks it, and runs it as a program of its own.
   GNU General Public License v3 (GPL-3.0.txt).
-  Source code: https://github.com/official-stockfish/Stockfish/tree/sf_19
+  Source code: https://github.com/official-stockfish/Stockfish/tree/69c51ed57190ebea7076a33e1caa447cf8fcb9bf
 
 Pieces on Luft's own board, from lichess-org/lila:
   Classic (cburnett) by Colin M. L. Burnett. GNU GPL v2 or later (GPL-2.0.txt).
